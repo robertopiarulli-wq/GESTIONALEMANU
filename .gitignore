@@ -1,0 +1,14 @@
+.streamlit/secrets.toml
+.streamlit/turso.local.toml
+.env
+BACKUP/
+ZIP/
+LOG/
+data/
+*.db
+*.db-wal
+*.db-shm
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
