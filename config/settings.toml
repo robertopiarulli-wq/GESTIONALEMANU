@@ -1,0 +1,37 @@
+[geo]
+# Coordinate centro + raggio di ricerca (metri)
+# Monopoli centro: 40.9525, 17.3013
+# Polignano a Mare centro: 40.9947, 17.2188
+
+[[geo.locations]]
+name = "Monopoli"
+lat = 40.9525
+lng = 17.3013
+radius_m = 6000   # copre centro + zone balneari (Capitolo, Cala Porta Vecchia...)
+
+[[geo.locations]]
+name = "Polignano a Mare"
+lat = 40.9947
+lng = 17.2188
+radius_m = 4000   # comune più piccolo
+
+[search]
+language = "it"
+region = "it"
+page_size = 60          # max 60 per request con Places API (New)
+max_results_per_category_per_location = 200
+
+[categories]
+# Ogni entry: nome_italiano → keyword per Text Search + type per filtro
+# "type" è il valore restituito da Google Places API (New)
+bar              = { keyword = "bar",              types = ["bar", "cafe"] }
+pasticcerie      = { keyword = "pasticceria",      types = ["bakery", "cafe"] }
+gelaterie        = { keyword = "gelateria",        types = ["food"] }
+panifici         = { keyword = "panificio",        types = ["bakery"] }
+ristoranti       = { keyword = "ristorante",       types = ["restaurant"] }
+pizzerie         = { keyword = "pizzeria",         types = ["restaurant"] }
+hotel_bb         = { keyword = "hotel b&b",        types = ["lodging"] }
+lidi             = { keyword = "lido stabilimento balneare", types = ["establishment"] }
+sale_ricevimento = { keyword = "sala ricevimenti", types = ["establishment"] }
+creperie         = { keyword = "creperia",         types = ["restaurant", "cafe"] }
+jogurterie       = { keyword = "yogurteria",       types = ["restaurant", "cafe"] }
